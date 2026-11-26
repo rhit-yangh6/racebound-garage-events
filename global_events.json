@@ -119,6 +119,12 @@
       "track": "spa",
       "layout": "",
       "note": "auto-generated"
+    },
+    "2972": {
+      "car": "bmw_m3_e92_s1",
+      "track": "imola",
+      "layout": "",
+      "note": "auto-generated"
     }
   }
 }
