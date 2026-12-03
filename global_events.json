@@ -125,6 +125,12 @@
       "track": "imola",
       "layout": "",
       "note": "auto-generated"
+    },
+    "2973": {
+      "car": "bmw_z4_s1",
+      "track": "ks_highlands",
+      "layout": "layout_short",
+      "note": "auto-generated"
     }
   }
 }
