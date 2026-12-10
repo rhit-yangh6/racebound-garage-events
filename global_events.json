@@ -131,6 +131,12 @@
       "track": "ks_highlands",
       "layout": "layout_short",
       "note": "auto-generated"
+    },
+    "2974": {
+      "car": "lotus_2_eleven_gt4",
+      "track": "ks_nurburgring",
+      "layout": "layout_gp_a",
+      "note": "auto-generated"
     }
   }
 }
