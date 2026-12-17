@@ -137,6 +137,12 @@
       "track": "ks_nurburgring",
       "layout": "layout_gp_a",
       "note": "auto-generated"
+    },
+    "2975": {
+      "car": "bmw_m3_e92",
+      "track": "ks_silverstone1967",
+      "layout": "",
+      "note": "auto-generated"
     }
   }
 }
