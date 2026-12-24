@@ -143,6 +143,12 @@
       "track": "ks_silverstone1967",
       "layout": "",
       "note": "auto-generated"
+    },
+    "2976": {
+      "car": "ruf_yellowbird",
+      "track": "ks_silverstone",
+      "layout": "gp",
+      "note": "auto-generated"
     }
   }
 }
