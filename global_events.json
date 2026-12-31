@@ -149,6 +149,12 @@
       "track": "ks_silverstone",
       "layout": "gp",
       "note": "auto-generated"
+    },
+    "2977": {
+      "car": "bmw_z4",
+      "track": "ks_zandvoort",
+      "layout": "",
+      "note": "auto-generated"
     }
   }
 }
